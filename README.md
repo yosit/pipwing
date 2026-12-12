@@ -12,7 +12,9 @@ Choose **Manual** to play. Tap the game, press Space, or press ↑ to flap. Pres
 
 ## From prompt to pilot
 
-> you should create the model by predicting the weights.
+**The original prompt:**
+
+> create a web based flappy birds in 8 bit graphics that is playable by an AI model. you should create the model by predicting the weights. should be pretty simple - no sound, just playability to show you can predict weights out of the box.
 
 The first pilot used a single neuron. That worked on fixed gates. With moving gaps and fireballs, an early version relied on separate dodge logic and sometimes changed direction halfway through a dodge.
 
