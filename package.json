@@ -1,0 +1,7 @@
+{
+  "name": "pipwing",
+  "private": true,
+  "scripts": {
+    "verify": "node --check art.js && node --check game.js && node --test flight.test.js"
+  }
+}
